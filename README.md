@@ -6,7 +6,7 @@ Second-year computer science student in Egypt. I like building complete, working
 
 ### [Treasure Hunt](https://mohamedeng969-bot.github.io/treasure-hunt-game/)
 
-A browser game in Arabic with three themed worlds: an old temple, a lost desert and a frozen kingdom. Ten levels, coins, hearts and a timer, all drawn on an HTML5 canvas without a single image file or library.
+A browser game in Arabic with three themed worlds: an old temple, a lost desert and a frozen kingdom. Three worlds with ten levels each, coins, hearts and a timer, all drawn on an HTML5 canvas without a single image file or library.
 
 `JavaScript` · `HTML5 Canvas` — [source](https://github.com/mohamedeng969-bot/treasure-hunt-game)
 
